@@ -1,0 +1,40 @@
+{
+  "name": "birthday-countdown",
+  "description": "A Laravel birthday countdown application",
+  "repository": "https://github.com/yourusername/birthday-countdown",
+  "keywords": ["laravel", "php", "birthday", "countdown"],
+  "env": {
+    "APP_ENV": {
+      "value": "production"
+    },
+    "APP_DEBUG": {
+      "value": "false"
+    },
+    "APP_KEY": {
+      "generator": "base64:32"
+    },
+    "APP_URL": {
+      "value": "https://your-app-name.herokuapp.com"
+    },
+    "DB_CONNECTION": {
+      "value": "sqlite"
+    },
+    "CACHE_DRIVER": {
+      "value": "file"
+    },
+    "SESSION_DRIVER": {
+      "value": "file"
+    },
+    "QUEUE_DRIVER": {
+      "value": "sync"
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/php"
+    }
+  ],
+  "addons": [
+    "heroku-postgresql:mini"
+  ]
+} 
